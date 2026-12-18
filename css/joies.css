@@ -1,0 +1,86 @@
+.titol-joies {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin-bottom: 50px;
+}
+
+.titol-joies div {
+    text-align: right;
+    animation: entra-dreta 0.8s ease-out both;
+}
+
+.titol-joies h1 {
+    font-size: 3em;
+}
+
+.titol-joies p {
+    font-size: 1.3em;
+}
+
+.graella {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.targeta {
+    text-decoration: none;
+}
+
+.targeta img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    filter: drop-shadow(5px 6px 8px rgba(0, 0, 0, 0.35));
+    transition: transform 0.4s ease;
+}
+
+.targeta:nth-child(odd) img {
+    transform: rotate(-2deg);
+}
+
+.targeta:nth-child(even) img {
+    transform: rotate(2deg);
+}
+
+.targeta:hover img {
+    transform: rotate(0) scale(1.08);
+}
+
+.targeta h3 {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+.targeta p {
+    font-family: "Space Mono", monospace;
+}
+
+@keyframes entra-dreta {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .graella {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .titol-joies h1 {
+        font-size: 2em;
+    }
+
+    .graella {
+        grid-template-columns: 1fr;
+        padding: 0 15%;
+    }
+}

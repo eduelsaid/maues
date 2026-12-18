@@ -1,0 +1,25 @@
+.banner {
+    height: 420px;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: apareix 1s ease-out both;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.peu {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 0 40px;
+}
+
+@media (max-width: 700px) {
+    .banner {
+        height: 220px;
+    }
+}

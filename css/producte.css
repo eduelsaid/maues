@@ -1,0 +1,90 @@
+.enrere {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 45px;
+    background-color: var(--vermell-clar);
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.enrere img {
+    width: 28px;
+}
+
+.enrere:hover {
+    background-color: var(--vermell-fosc);
+    transform: translateX(-6px);
+}
+
+.fitxa {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.fotos {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.joia {
+    width: 75%;
+    filter: drop-shadow(6px 8px 10px rgba(0, 0, 0, 0.4));
+    transform: rotate(4deg);
+    transition: transform 0.4s;
+}
+
+.joia:hover {
+    transform: rotate(0) scale(1.05);
+}
+
+.amb-model .model {
+    width: 75%;
+    margin-left: 10%;
+    margin-right: auto;
+}
+
+.amb-model .joia {
+    position: absolute;
+    right: 5%;
+    bottom: 5%;
+    width: 50%;
+}
+
+.fitxa-info {
+    flex: 1;
+    padding: 40px;
+    background-color: var(--vermell-clar);
+    border-radius: 25px;
+    text-align: center;
+    animation: apareix 0.8s ease-out both;
+}
+
+.fitxa-info h1 {
+    font-size: 4em;
+}
+
+.fitxa-info p {
+    max-width: 400px;
+    margin: 10px auto 35px;
+    font-size: 1.1em;
+}
+
+main {
+    max-width: 980px;
+}
+
+@media (max-width: 800px) {
+    .fitxa {
+        flex-direction: column;
+    }
+
+    .fitxa-info h1 {
+        font-size: 2.8em;
+    }
+}

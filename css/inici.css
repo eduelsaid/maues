@@ -1,0 +1,48 @@
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: center;
+    animation: apareix 1s ease-out both;
+}
+
+.hero h1 {
+    font-size: 5.5em;
+}
+
+.hero-text p {
+    max-width: 420px;
+    margin: 5px auto 40px;
+    font-size: 1.4em;
+}
+
+.hero-imatge {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-imatge img {
+    width: 95%;
+    filter: drop-shadow(8px 10px 12px rgba(0, 0, 0, 0.4));
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.hero-imatge img:hover {
+    transform: rotate(-3deg) scale(1.05);
+    filter: drop-shadow(14px 18px 16px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 3.8em;
+    }
+}
